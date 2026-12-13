@@ -338,3 +338,10 @@ Telegram 群组：[https://t.me/+iPUzZb_YAH45ZmVh](https://t.me/+iPUzZb_YAH45ZmV
 | **Observability** | Prometheus + Grafana, OpenTelemetry |
 | **CI/CD** | GitHub Actions, Helm |
 | **Infra** | AWS (EKS, RDS, S3) |
+
+
+## 🏢 Internal Open Source
+This project is for internal use only.
+External distribution and commercial use are forbidden.
+## 📮 Contact
+Reach maintainer for access and support.
