@@ -314,3 +314,13 @@ Telegram 群组：[https://t.me/+iPUzZb_YAH45ZmVh](https://t.me/+iPUzZb_YAH45ZmV
 ## License
 
 本项目采用 [GPL-3.0](LICENSE) 许可证。
+
+
+## How to Contribute
+1. Fork this repository
+2. Create a feature branch: `git checkout -b feature/awesome-feature`
+3. Commit your changes with clear messages
+4. Open a PR against the main branch
+5. Respond to review comments
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
